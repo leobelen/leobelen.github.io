@@ -10,7 +10,7 @@
 <title>Cuestionario | El Blog de Leonardo Belén</title>
 <meta charset="utf-8">
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-S7MRCEB08R"></script>
 <script>
@@ -46,15 +46,13 @@
 
 
 
-<link rel="preload" href="https://leobelen.github.io/css/styles.df28c9a1cd7fcf40dfec9e3dd704f95f3b8abae9238aa5d4eed563bd15a6a9309fa28ac50e56020ada6178bbe61eb413dfcd6805a46d910fd542cf287d16196a.css" integrity = "sha512-3yjJoc1/z0Df7J491wT5XzuKuukjiqXU7tVjvRWmqTCfoorFDlYCCtpheLvmHrQT381oBaRtkQ/VQs8ofRYZag==" as="style" crossorigin="anonymous">
+<link rel="preload" href="https://leobelen.github.io/css/styles.min.d0baa06275adfb616925a770d7983ad464c78de2b369a09e7d0a6ef22beb86214b946e0e48353503dfa6adb3e08fccc962980293ae9956e9a52c9f3a77dba29f.css" integrity = "sha512-0LqgYnWt&#43;2FpJadw15g61GTHjeKzaaCefQpu8ivrhiFLlG4OSDU1A9&#43;mrbPgj8zJYpgCk66ZVumlLJ86d9uinw==" as="style">
 
 
-
-<link rel="preload" href="https://leobelen.github.io/es/js/bundle.a52a1e2619c43d27ca0d45987a70844a0d682d0f75f1f9d4d7cae833b13232f823988cbf33d229674e78c9258d4d13aa06241d58b9949cca6f2171938eb7172f.js" as="script" integrity=
-"sha512-pSoeJhnEPSfKDUWYenCESg1oLQ918fnU18roM7EyMvgjmIy/M9IpZ054ySWNTROqBiQdWLmUnMpvIXGTjrcXLw==" crossorigin="anonymous">
+<script>(function(){try{var m=localStorage.getItem('colorMode');if(m==='lit'||m==='dim'){document.documentElement.setAttribute('data-mode',m);}}catch(e){}})();</script>
 
 
-<link rel="stylesheet" type="text/css" href="https://leobelen.github.io/css/styles.df28c9a1cd7fcf40dfec9e3dd704f95f3b8abae9238aa5d4eed563bd15a6a9309fa28ac50e56020ada6178bbe61eb413dfcd6805a46d910fd542cf287d16196a.css" integrity="sha512-3yjJoc1/z0Df7J491wT5XzuKuukjiqXU7tVjvRWmqTCfoorFDlYCCtpheLvmHrQT381oBaRtkQ/VQs8ofRYZag==" crossorigin="anonymous">
+<link rel="stylesheet" type="text/css" href="https://leobelen.github.io/css/styles.min.d0baa06275adfb616925a770d7983ad464c78de2b369a09e7d0a6ef22beb86214b946e0e48353503dfa6adb3e08fccc962980293ae9956e9a52c9f3a77dba29f.css" integrity="sha512-0LqgYnWt&#43;2FpJadw15g61GTHjeKzaaCefQpu8ivrhiFLlG4OSDU1A9&#43;mrbPgj8zJYpgCk66ZVumlLJ86d9uinw==">
 
   </head>
   <body
@@ -65,7 +63,7 @@
   >
 
 <header class="nav_header" >
-  <nav class="nav"><a href='https://leobelen.github.io/es/' class="nav_brand nav_item" title="El Blog de Leonardo Belén">El Blog de Leonardo Belén
+  <nav class="nav" aria-label="Main navigation"><a href='https://leobelen.github.io/es/' class="nav_brand nav_item" title="El Blog de Leonardo Belén">El Blog de Leonardo Belén
   <div class="nav_close">
     <div><svg class="icon">
   <title>open-menu</title>
@@ -107,21 +105,21 @@
         </div>
       </div>
 <div class='follow'>
-  <a href="https://github.com/leobelen">
+  <a href="https://github.com/leobelen" aria-label="github">
     <svg class="icon">
   <title>github</title>
   <use xlink:href="#github"></use>
 </svg>
 
   </a>
-  <a href="https://twitter.com/leobelen">
+  <a href="https://twitter.com/leobelen" aria-label="twitter">
     <svg class="icon">
   <title>twitter</title>
   <use xlink:href="#twitter"></use>
 </svg>
 
   </a>
-  <a href="https://www.linkedin.com/in/leobelen">
+  <a href="https://www.linkedin.com/in/leobelen" aria-label="linkedin">
     <svg class="icon">
   <title>linkedin</title>
   <use xlink:href="#linkedin"></use>
@@ -129,7 +127,7 @@
 
   </a>
     
-  <a href="https://leobelen.github.io/es/index.xml">
+  <a href="https://leobelen.github.io/es/index.xml" aria-label="rss">
     <svg class="icon">
   <title>rss</title>
   <use xlink:href="#rss"></use>
@@ -137,7 +135,7 @@
 
   </a>
 <div class="color_mode">
-  <input type="checkbox" class="color_choice" id="mode">
+  <input type="checkbox" class="color_choice" id="mode" aria-label="Toggle light/dark mode">
 </div>
 
 </div>
@@ -161,7 +159,7 @@
       </h3>
       
   <div class="post_meta">
-  <span> ✍️ Leonardo Javier Belén</span>
+    <span> ✍️ Leonardo Javier Belén</span>
     <span><svg class="icon">
   <title>calendar</title>
   <use xlink:href="#calendar"></use>
@@ -170,45 +168,12 @@
     <span class="post_date">
       2025-06-09	  
     </span>
-    <span class="post_time">  4 min read</span><span>&nbsp; <a href='https://leobelen.github.io/es/tags/veritas-in-simplicibus-est/' title="Veritas in Simplicibus est" class="post_tag button button_translucent">Veritas in Simplicibus est
+    <span class="post_time"> · 4 min read</span><span>&nbsp;· <a href='https://leobelen.github.io/es/tags/veritas-in-simplicibus-est/' title="Veritas in Simplicibus est" class="post_tag button button_translucent">Veritas in Simplicibus est
         </a><a href='https://leobelen.github.io/es/tags/vise/' title="ViSe" class="post_tag button button_translucent">ViSe
         </a><a href='https://leobelen.github.io/es/tags/cuestionario/' title="Cuestionario" class="post_tag button button_translucent">Cuestionario
         </a><a href='https://leobelen.github.io/es/tags/redefiniendo-el-futuro/' title="Redefiniendo el futuro" class="post_tag button button_translucent">Redefiniendo el futuro
         </a>
     </span>
-    <span class="page_only">&nbsp;
-  <div class="post_share">
-    Compartir en:
-    <a href="https://twitter.com/intent/tweet?text=Revolucionando%20la%20Administraci%c3%b3n%20Tributaria%3a%20C%c3%b3mo%20el%20Framework%20de%20ViSe%20est%c3%a1%20Transformando%20la%20Tecnolog%c3%ada%20Gubernamental&url=https%3a%2f%2fleobelen.github.io%2fes%2fpost%2f2025-06-09-revolucionando-la-administracion-tributaria-como-el-framework-de-vise-esta-transformando-la-tecnologia-gubernamental%2f&tw_p=tweetbutton" class="twitter" title="Compartir en Twitter" target="_blank" rel="nofollow">
-      <svg class="icon">
-  <title>twitter</title>
-  <use xlink:href="#twitter"></use>
-</svg>
-
-    </a>
-    <a href="https://www.facebook.com/sharer.php?u=https%3a%2f%2fleobelen.github.io%2fes%2fpost%2f2025-06-09-revolucionando-la-administracion-tributaria-como-el-framework-de-vise-esta-transformando-la-tecnologia-gubernamental%2f&t=Revolucionando%20la%20Administraci%c3%b3n%20Tributaria%3a%20C%c3%b3mo%20el%20Framework%20de%20ViSe%20est%c3%a1%20Transformando%20la%20Tecnolog%c3%ada%20Gubernamental" class="facebook" title="Compartir en Facebook" target="_blank" rel="nofollow">
-      <svg class="icon">
-  <title>facebook</title>
-  <use xlink:href="#facebook"></use>
-</svg>
-
-    </a>
-    <a href="#linkedinshare" id = "linkedinshare" class="linkedin" title="Compartir en LinkedIn" rel="nofollow">
-      <svg class="icon">
-  <title>linkedin</title>
-  <use xlink:href="#linkedin"></use>
-</svg>
-
-    </a>
-    <a href="https://leobelen.github.io/es/post/2025-06-09-revolucionando-la-administracion-tributaria-como-el-framework-de-vise-esta-transformando-la-tecnologia-gubernamental/" title="Copy Link" class="link link_yank">
-      <svg class="icon">
-  <title>copy</title>
-  <use xlink:href="#copy"></use>
-</svg>
-
-    </a>
-  </div>
-  </span>
   </div>
 
     </div>
@@ -241,7 +206,6 @@
       </div>
       
         <div class="pale">
-          
             <p>El sector global de la administración tributaria se encuentra en una encrucijada. Los sistemas heredados se ven sometidos a una gran presión bajo arquitecturas obsoletas, los costos de cumplimiento consumen el 30% de los presupuestos operativos y los ciudadanos exigen cada vez más transparencia en la gestión de los …</p>
           
           <br>
@@ -335,7 +299,7 @@
     </ul>
     <div>
       <h2 class="mt-4 taxonomy" id="tags-section">Tags</h2>
-      <nav class="tags_nav">
+      <nav class="tags_nav" aria-labelledby="tags-section">
         <a href='https://leobelen.github.io/es/tags/administraci%C3%B3n-tributaria/' class="post_tag button button_translucent" title="administración tributaria">
           ADMINISTRACIÓN TRIBUTARIA
           <span class="button_tally">35</span>
@@ -901,7 +865,7 @@
 <footer class="footer">
   <div class="footer_inner wrap pale">
     <img src='https://leobelen.github.io/icons/copy.svg' class="icon icon_2 transparent" alt="Copyright © 2017-2024, Leonardo Javier Belén; all rights reserved.">
-    <p>Copyright&nbsp;2017-&nbsp;<span class="year"></span>&nbsp;COPYRIGHT © 2017-2024, LEONARDO JAVIER BELÉN; ALL RIGHTS RESERVED.. Todos los Derechos Reservados</p><a class="to_top" href="#documentTop">
+    <p>Copyright&nbsp;2017-&nbsp;<span class="year"></span>&nbsp;COPYRIGHT © 2017-2024, LEONARDO JAVIER BELÉN; ALL RIGHTS RESERVED.. Todos los Derechos Reservados</p><a class="to_top" href="#documentTop" aria-label="Back to top">
   <svg class="icon">
   <title>to-top</title>
   <use xlink:href="#to-top"></use>
@@ -912,9 +876,9 @@
   </div>
 </footer>
 
-<script type="text/javascript" src="https://leobelen.github.io/es/js/bundle.a52a1e2619c43d27ca0d45987a70844a0d682d0f75f1f9d4d7cae833b13232f823988cbf33d229674e78c9258d4d13aa06241d58b9949cca6f2171938eb7172f.js" integrity="sha512-pSoeJhnEPSfKDUWYenCESg1oLQ918fnU18roM7EyMvgjmIy/M9IpZ054ySWNTROqBiQdWLmUnMpvIXGTjrcXLw==" crossorigin="anonymous"></script>
+<script defer src="https://leobelen.github.io/es/js/bundle.min.bc70173d14e4fc4ad33713ff0721f9e21cd13ccf966b62c37970b11fdf8f72698a592b532984e784f0cdbf0f1d8123a67df885f2de2404836e8addda9dd943f0.js" integrity="sha512-vHAXPRTk/ErTNxP/ByH54hzRPM&#43;Wa2LDeXCxH9&#43;PcmmKWStTKYTnhPDNvw8dgSOmffiF8t4kBINuit3andlD8A=="></script>
 
-  <script src="https://leobelen.github.io/js/search.min.4c2b0421d128bbd7c43fc7d662fb5dfd8e439c60ee92c900a26d72d9c3271d2256f5bac9f6f919cddfd55101e9272898716cbb3381b4360bf43a66a5f7664f54.js"></script>
+  <script defer src="https://leobelen.github.io/js/search.min.c9c1d550e081f8a931d08203687fbf51f5dc86d76ec56377b9a966e9f37dc5f28f6a6f9b11815445f66b21d2c1e3a66f5a56c88bb63a608e6d38148f69ffeb53.js"></script>
 
   </body>
 </html>
